@@ -1,0 +1,155 @@
+ *{
+        box-sizing: border-box;
+    }
+    body{
+        background-color: antiquewhite;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    
+    }
+    .weatherform{
+        margin: 20px;
+    }
+    .cityinput{
+        padding: 10px;
+        font-size:  40PX;
+        font-weight: bold;
+        border:2px solid black;
+        border-radius:10px;
+        margin: 10px;
+        width: 500px;
+        height: 70PX;
+    }
+    button[type="submit"]{
+        padding: 10px 20px;
+        font-weight: bold;
+        font-size: 2rem;
+        background-color: hsl(122, 39%, 50%);
+        color: aliceblue;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 10px 10px;
+    }
+    button[type="submit"]:hover{
+        background-color: hsl(122, 39%, 25%);
+    }
+    .card{
+        background: linear-gradient(180deg,hsl(210, 100%, 75%),orange);
+        padding: 50px;
+        box-shadow: 2px 2px 5px black;
+        max-width: 800px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        border-radius: 20px;
+        z-index: 1000;
+        margin-bottom: 30px;
+    }
+    h1{
+        font-size: 4rem;
+        margin-top: 0px;
+        margin-bottom: 25px;
+    }
+    p{
+        font-size: 1.5rem;
+        margin: 5px 0px;
+    }
+    .tempdisplay{
+        font-size: 40px;
+        font-weight: bolder;
+        padding-bottom: 20px;
+    }
+    .citydisplay .tempdisplay{
+        font-size: 3.5rem;
+        font-weight: bold;
+        color: hsl(0, 0%, 0%,0.75);
+    }
+    .humiditydisplay{
+        font-weight: bold;
+        margin-bottom: 25px;
+        color: aliceblue;
+    }
+    .descdisplay{
+        font-style: italic;
+        font-weight: bold;
+        font-size: 2rem;
+    }
+    .weatheremmoji{
+        margin: 0;
+        font-size: 7.5rem;
+        color: black;
+    }
+    .errordisplay{
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: black;
+        
+    }
+    #button-color{
+        width:100px;
+        height:30px;
+        border-radius: 100%;
+        font-weight: bolder;
+        border: 2px solid antiquewhite;
+        background-color: black;
+        color: aliceblue;
+        margin-left: 600px;
+        margin-top: 10px;
+    }
+    .raindrop {
+      position: absolute;
+      user-select: none;
+      width: 100%;
+    }
+    @media (max-width: 600px){
+       .card{
+        width: 400px;
+        height: 540px;
+    }
+    .cityinput{
+        margin-left: 10px;
+        width: 450px;
+        margin-top: 0px;
+    }
+     button[type="submit"]{
+        margin: 10px 0px;
+        margin-left: 120px;
+    }
+     #button-color{
+        margin-left: 350px;
+        margin-top: 10px;
+     }
+}
+    @media (min-width: 1025px) {
+         .card{
+        min-width: 700px;
+        height: 500px;
+    }
+     button[type="submit"]{
+        margin: 10px 0px;
+        margin-left: 10px;
+    }
+     #button-color{
+        margin-left: 600px;
+        margin-top: 10px;
+        margin-bottom: 0px;
+    }
+}
+  .raindrop {
+    position: absolute;
+    top: -50px; /* start above screen */
+    font-size: 1.5rem;
+    animation-name: fall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    z-index: -1;
+  }
+
+  @keyframes fall {
+    0% { top: -50px; opacity: 1; }
+    80% { opacity: 1; }
+    100% { top: 100vh; opacity: 0; }
+  }
